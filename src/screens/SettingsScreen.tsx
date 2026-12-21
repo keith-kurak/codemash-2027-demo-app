@@ -41,7 +41,10 @@ export default function SettingsScreen() {
     });
 
   return (
-    <ScrollView style={styles.container} contentContainerStyle={styles.content}>
+    <ScrollView
+      style={styles.container}
+      contentContainerStyle={styles.content}
+      contentInsetAdjustmentBehavior="automatic">
       <Card title="Reminders">
         <Row label="Session reminders">
           <Switch

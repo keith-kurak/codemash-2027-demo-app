@@ -52,30 +52,32 @@ export default function ScheduleScreen() {
         }}
       />
 
-      <View style={styles.filters}>
-        <SegmentedControl
-          options={DAYS.map((d) => ({ value: d.key, label: d.label }))}
-          value={day}
-          onChange={setDay}
-        />
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.chips}>
-          <Chip label="All" selected={track === null} onPress={() => setTrack(null)} />
-          {TRACKS.map((t) => (
-            <Chip
-              key={t}
-              label={t}
-              color={TRACK_COLORS[t]}
-              selected={track === t}
-              onPress={() => setTrack(track === t ? null : t)}
-            />
-          ))}
-        </ScrollView>
-      </View>
-
       <SectionList
         sections={groupByStart(sessions)}
         keyExtractor={(session) => session.id}
         contentContainerStyle={styles.list}
+        contentInsetAdjustmentBehavior="automatic"
+        ListHeaderComponent={
+          <View style={styles.filters}>
+            <SegmentedControl
+              options={DAYS.map((d) => ({ value: d.key, label: d.label }))}
+              value={day}
+              onChange={setDay}
+            />
+            <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.chips}>
+              <Chip label="All" selected={track === null} onPress={() => setTrack(null)} />
+              {TRACKS.map((t) => (
+                <Chip
+                  key={t}
+                  label={t}
+                  color={TRACK_COLORS[t]}
+                  selected={track === t}
+                  onPress={() => setTrack(track === t ? null : t)}
+                />
+              ))}
+            </ScrollView>
+          </View>
+        }
         renderSectionHeader={({ section }) => (
           <Text style={styles.sectionHeader}>{formatTime(section.start)}</Text>
         )}
