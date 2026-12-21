@@ -56,11 +56,7 @@ export function Chip({
   return (
     <Pressable
       onPress={onPress}
-      style={[
-        styles.chip,
-        { borderColor: color },
-        selected && { backgroundColor: color },
-      ]}>
+      style={[styles.chip, { borderColor: color }, selected && { backgroundColor: color }]}>
       <Text style={[styles.chipText, { color: selected ? '#FFFFFF' : color }]}>{label}</Text>
     </Pressable>
   );
