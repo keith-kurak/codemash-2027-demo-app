@@ -4,6 +4,7 @@ import {
   Alert,
   KeyboardAvoidingView,
   Modal,
+  Platform,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -48,9 +49,16 @@ export default function SessionScreen() {
   };
 
   return (
-    <KeyboardAvoidingView behavior="padding" style={styles.container}>
+    <KeyboardAvoidingView
+      behavior={Platform.OS === 'ios' ? undefined : 'padding'}
+      style={styles.container}>
       <Stack.Screen options={{ title: session.track }} />
-      <ScrollView contentContainerStyle={styles.content} contentInsetAdjustmentBehavior="automatic">
+      <ScrollView
+        contentContainerStyle={styles.content}
+        contentInsetAdjustmentBehavior="automatic"
+        automaticallyAdjustKeyboardInsets
+        keyboardDismissMode="interactive"
+        keyboardShouldPersistTaps="handled">
         <View style={styles.header}>
           <View style={[styles.badge, { backgroundColor: TRACK_COLORS[session.track] }]}>
             <Text style={styles.badgeText}>{session.track}</Text>
