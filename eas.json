@@ -10,12 +10,17 @@
     },
     "simulator": {
       "distribution": "internal",
+      "environment": "preview",
       "ios": {
         "simulator": true
       },
       "android": {
         "buildType": "apk"
       }
+    },
+    "explore": {
+      "extends": "simulator",
+      "environment": "explore"
     }
   }
 }

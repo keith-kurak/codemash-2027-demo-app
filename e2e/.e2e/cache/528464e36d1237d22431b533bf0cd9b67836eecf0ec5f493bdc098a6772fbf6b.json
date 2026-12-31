@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-31T05:52:13.274Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap other \"Friday\"",
+        "target": {
+          "role": "other",
+          "name": "Friday"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap other \"Accessibility Is a Feature, Parker Hugh…\"",
+        "target": {
+          "role": "other",
+          "name": "Accessibility Is a Feature, Parker Hughes · Cypress, ☆"
+        }
+      }
+    ],
+    "executor": {
+      "name": "claude-code",
+      "version": "1"
+    },
+    "recordedFor": {
+      "testId": "tests/01-schedule.e2e.ts::schedule::finds%20a%20Friday%20session%20and%20opens%20its%20details",
+      "targetId": "ios",
+      "instructionDigest": "b3ca3b972037d870ed20cb7703d398bde83c8dee1a1800227787134dab871fa9",
+      "paramsDigest": "6afd4980167554c5b128b5ab9bc04eaeed674b193f688ac3adb73a2e00b490e5",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "summary": "Tapped Friday, then opened \"Accessibility Is a Feature\". The detail screen shows Parker Hughes, Friday 10:30 AM, Cypress.",
+    "startPath": "dev.expo.codemash2027.agenda / Agenda",
+    "endPath": "dev.expo.codemash2027.agenda / Mobile",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Agenda",
+        "testId": "BackButton"
+      },
+      {
+        "role": "text",
+        "name": "Mobile"
+      },
+      {
+        "role": "other",
+        "name": "☆ Add to My Agenda"
+      },
+      {
+        "role": "other",
+        "name": "☆"
+      },
+      {
+        "role": "other",
+        "name": "Content ▾"
+      },
+      {
+        "role": "navigation",
+        "testId": "Mobile"
+      },
+      {
+        "role": "text",
+        "name": "Accessibility Is a Feature"
+      },
+      {
+        "role": "text",
+        "name": "Parker Hughes"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "text",
+        "name": "Agenda"
+      },
+      {
+        "role": "other",
+        "name": "Settings"
+      },
+      {
+        "role": "other",
+        "name": "Thursday"
+      },
+      {
+        "role": "other",
+        "name": "Friday"
+      },
+      {
+        "role": "other",
+        "name": "All"
+      },
+      {
+        "role": "other",
+        "name": "Mobile"
+      },
+      {
+        "role": "other",
+        "name": "Web"
+      },
+      {
+        "role": "other",
+        "name": "AI"
+      }
+    ],
+    "endWaitMs": 12869,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "45d13cdd9b18e818857fe65a068939eb8dffa21c10791de4979eb940eb973a40",
+      "platform": "ios",
+      "engineName": "mobile",
+      "engineSpiVersion": 1,
+      "appIdentity": "99de73e4478705f654d29d6deceda28580471259ad8bcf213cac650194f5eeba",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

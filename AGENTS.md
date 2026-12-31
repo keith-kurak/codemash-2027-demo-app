@@ -34,6 +34,12 @@ Run lint and typecheck before declaring any task done.
 Use EAS to build, sign, and submit the app in the cloud (`eas build`, `eas submit`) and to ship over-the-air updates (`eas update`) — no local Xcode or Android Studio required. Run EAS CLI as `bunx eas-cli <command>` in Bun projects, or `npx eas-cli@latest <command>` otherwise; substitute that for bare `eas` in docs examples.
 Docs: https://docs.expo.dev/eas/index.md
 
+## Automation
+
+- EAS Workflows are in `.eas/workflows/`, and their helper scripts are in `.eas/agents/`. The README lists the triggers. EAS limits a workflow file to 16 KiB.
+- The agent prompts in the workflows and the tests in `e2e/` name UI text. Keep them in step with `src/`.
+- `e2e/` is a separate npm package. When a change breaks its recorded step, record it again (see the README). `main` and `expo-ui` have different recordings: do not copy one over the other in a merge.
+
 ## Rules
 
 - If `ios/` and `android/` directories do not exist, they are generated (Continuous Native Generation). Never create or edit them by hand — configure native behavior in `app.json` and config plugins.
