@@ -14,7 +14,8 @@ describe('schedule', { serial: true, tags: ['smoke', 'schedule'] }, () => {
       params: { title: 'Accessibility Is a Feature' },
     });
 
-    await expect(screen.getByText('Friday 10:30 AM')).toBeVisible({ timeout: 15_000 });
+    // SwiftUI joins the row's label and value: "When, Friday 10:30 AM"
+    await expect(screen.getByText(/Friday 10:30 AM$/)).toBeVisible({ timeout: 15_000 });
     await expect(screen.getByText('Parker Hughes')).toBeVisible();
   });
 });
