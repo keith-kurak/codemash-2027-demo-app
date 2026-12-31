@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-31T06:01:29.111Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap tab \"Friday\" in \"Thursday\"",
+        "target": {
+          "role": "tab",
+          "name": "Friday",
+          "within": "Thursday"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Accessibility Is a Feature, Parker Hugh…\" in \"Accessibility Is a Feature\"",
+        "target": {
+          "role": "button",
+          "name": "Accessibility Is a Feature, Parker Hughes · Cypress",
+          "within": "Accessibility Is a Feature"
+        }
+      }
+    ],
+    "executor": {
+      "name": "claude-code",
+      "version": "1"
+    },
+    "recordedFor": {
+      "testId": "tests/01-schedule.e2e.ts::schedule::finds%20a%20Friday%20session%20and%20opens%20its%20details",
+      "targetId": "ios",
+      "instructionDigest": "b3ca3b972037d870ed20cb7703d398bde83c8dee1a1800227787134dab871fa9",
+      "paramsDigest": "6afd4980167554c5b128b5ab9bc04eaeed674b193f688ac3adb73a2e00b490e5",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "summary": "I selected the Friday tab and opened \"Accessibility Is a Feature\". The detail screen shows Parker Hughes, Friday 10:30 AM, Cypress.",
+    "startPath": "dev.expo.codemash2027.agenda / Agenda",
+    "endPath": "dev.expo.codemash2027.agenda",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Agenda",
+        "testId": "BackButton"
+      },
+      {
+        "role": "button",
+        "name": "favorite"
+      },
+      {
+        "role": "text",
+        "name": "Mobile"
+      },
+      {
+        "role": "text",
+        "name": "Accessibility Is a Feature"
+      },
+      {
+        "role": "text",
+        "name": "Parker Hughes"
+      },
+      {
+        "role": "text",
+        "name": "Details"
+      },
+      {
+        "role": "text",
+        "name": "When"
+      },
+      {
+        "role": "text",
+        "name": "Length"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "filter"
+      },
+      {
+        "role": "button",
+        "name": "Gear shape"
+      },
+      {
+        "role": "text",
+        "name": "Agenda"
+      },
+      {
+        "role": "tab",
+        "name": "Thursday",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "tab",
+        "name": "Friday"
+      },
+      {
+        "role": "text",
+        "name": "Native UI Without the Native Code"
+      },
+      {
+        "role": "text",
+        "name": "Riley Chen · Cypress"
+      },
+      {
+        "role": "text",
+        "name": "CSS Is Awesome (Really)"
+      }
+    ],
+    "endWaitMs": 13137,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "45d13cdd9b18e818857fe65a068939eb8dffa21c10791de4979eb940eb973a40",
+      "platform": "ios",
+      "engineName": "mobile",
+      "engineSpiVersion": 1,
+      "appIdentity": "99de73e4478705f654d29d6deceda28580471259ad8bcf213cac650194f5eeba",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

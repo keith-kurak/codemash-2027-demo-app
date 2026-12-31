@@ -1,0 +1,30 @@
+mode: deterministic
+app:
+  name: codemash-2027-demo-app
+  platform: ios
+  bundleId: dev.expo.codemash2027.agenda
+  easProfile: explore
+  scheme: codemash2027demoapp
+navigation:
+  provider: expo-router
+device:
+  name: iPhone 17
+parameters:
+  /session/[id]:
+    id: s3
+exploration:
+  scope: changes
+capture:
+  maxMinutes: 30
+  maxActions: 500
+  appearance: auto
+  launch: screenshot
+  reset: root-link
+  unattributed: publish
+report:
+  preview:
+    hosting: eas
+    # Hosted reports go to this Expo Hosting project. It exists already (shared with
+    # keith-kurak/expo-demo-harness), so CI never needs to create projects.
+    owner: keithco
+    project: explore-eas-workflow-demo-explore
